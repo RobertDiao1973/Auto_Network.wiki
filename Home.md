@@ -1,7 +1,7 @@
 Purpose:  a "New Language" of network automation: 
 * **Human Style Language:** Anyone without any coding program can start 'Network Automation' immediately. 
 * **Flexibility for Extension**: The new language can be embeded into python script. 
-* **Unified Interface**: CLI: SSH, Telnet, Serial HTTP: Selenium, RestAPI
+* **Unified Interface**: SSH, Telnet, Serial, HTTP Selenium, RestAPI
 
 The examples in the folder, are only to show to how to develop your automation basing on the "New Language".
 The source code of the "New Language" is not in the folder. 
