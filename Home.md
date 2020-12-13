@@ -1,18 +1,14 @@
 # Network Automation Language
-## 1. What can you  get from the new automation language platform?
+## 1. What can you do wit the new automation language platform?
 * Help you to automatically deploy and monitor all device in your network
 * Help you to develop automation test
 * Make your network device become programmable to your customers
 
-## 2. Advantages: 
+## 2. Advantages of the new automation language platform: 
 * **Human Style Language:** Anyone without any coding program can start 'Network Automation' immediately. 
 * **Flexibility for Extension**: The new language can be embeded into python script. 
 * **Unified Interface**: SSH, Telnet, Serial, HTTP Selenium, RestAPI
 
-The examples in the folder, are only to show to how to develop your automation basing on the "New Language".
-The source code of the "New Language" is not in the folder. 
-
-If you are interested with the source code of the "New Language", please contact with me by email: robertdiao@hotmail.com
 
 ## 3. Syntax:
 ### 3.1. " ... "  means wait
@@ -92,4 +88,7 @@ for idx in range(1,10):
 
 print('###   Example  Done  ###')
 
-   
+## 5. Attentions:
+* The examples in the folder, are only to show to how to develop your automation basing on the "New Language".
+* The source code of the "New Language" is not in the folder. 
+If you are interested with the source code of the "New Language", please contact with me by email: robertdiao@hotmail.com
