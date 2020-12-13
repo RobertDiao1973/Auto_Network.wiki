@@ -1,4 +1,9 @@
 # Network Automation Language
+## 1. What can you  get from the new automation language platform?
+* Help you to automatically deploy and monitor all device in your network
+* Help you to develop automation test
+* Make your network device become programmable to your customers
+
 ## 1. Advantages: 
 * **Human Style Language:** Anyone without any coding program can start 'Network Automation' immediately. 
 * **Flexibility for Extension**: The new language can be embeded into python script. 
