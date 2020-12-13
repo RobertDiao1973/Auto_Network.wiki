@@ -10,13 +10,16 @@ If you are interested with the source code of the "New Language", please contact
 
 ## Syntax:
 ### 1. " ... "  means wait
-"..."  :  wait for default timer
+"..."   :  wait for default timer
 
-"... 5":  wait for 5 seconds
+"... 5" :  wait for 5 seconds
 
 A real example in Linux host:
+
 ifconfig ens0 down
+
 ... 10
+
 ifconfig ens0 up
 
 ### 2.  "...->"  means setting output to a variable which can be used in python script.
