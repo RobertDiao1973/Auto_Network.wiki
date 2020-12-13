@@ -17,9 +17,7 @@ If you are interested with the source code of the "New Language", please contact
 A real example in Linux host:
 
 ifconfig ens0 down
-
 ... 10
-
 ifconfig ens0 up
 
 ### 2.  "...->"  means setting output to a variable which can be used in python script.
