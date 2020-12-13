@@ -1,4 +1,5 @@
 # Network Automation Language
+Advantages: ## 
 * **Human Style Language:** Anyone without any coding program can start 'Network Automation' immediately. 
 * **Flexibility for Extension**: The new language can be embeded into python script. 
 * **Unified Interface**: SSH, Telnet, Serial, HTTP Selenium, RestAPI
