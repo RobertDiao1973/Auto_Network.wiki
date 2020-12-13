@@ -11,7 +11,7 @@
 
 
 ## 3. Syntax:
-### 3.1. " ... "  means wait
+### 3.1. " ... "  : wait
 "..."   :  wait for default timer
 
 "... 5" :  wait for 5 seconds
@@ -24,7 +24,7 @@ ifconfig ens0 down
 
 ifconfig ens0 up
 
-### 3.2.  "...->"  means setting output to a variable which can be used in python script.
+### 3.2.  "...->"  : setting output to a variable which can be used in python script.
 "ping 8.8.8.8 -c 3 ...-> $ping_result"     :     set 'output of ping 8.8.8.8' to variable 'ping_result'
 
 "ping 8.8.8.8      ...-> $ping_result,10"  :     ping 8.8.8.8 for 10 , and set output to variable 'ping_result' after 10 seconds
@@ -39,7 +39,7 @@ ping 8.8.8.8 -c 3  ...-> $ping_result
 
 print(ping_result)
 
-### 3.3. "...==" means checking output is expectation or not:
+### 3.3. "...==" : checking output is expectation or not:
 
 ls -l         ...== 'test.txt'                :  On linux host, check whether text.txt is in current folder.
 
