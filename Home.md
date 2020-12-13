@@ -12,6 +12,7 @@ If you are interested with the source code of the "New Language", please contact
 ### 1. " ... "  means wait
 "..."  :  wait for default timer
 "... 5":  wait for 5 seconds
+
 A real example in Linux host:
 ifconfig ens0 down
 ... 10
