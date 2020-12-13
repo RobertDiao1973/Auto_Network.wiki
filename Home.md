@@ -12,7 +12,9 @@
 
 ## 3. Syntax:
 ### 3.1. " ... "  : wait
-"..."   :  wait for default timer
+"..."   :  
+***
+wait for default timer
 
 "... 5" :  wait for 5 seconds
 
