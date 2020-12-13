@@ -49,3 +49,15 @@ A script example in my home WiFi Box:
 [Home_WiFi_Gateway]:
 
 browser.open('192.168.0.1')  ...== 'User',10  : On browser, open 192.168.0.1, and wait 'User' shows up on Login page
+
+
+## 3. How to embed the new language into python script ?
+### 3.1  variables  are shared between the new language and python script. For example:
+[Python]
+print('###  Example 1   ')
+cisco_name    = 'ciscoasa'      ## define a variable in python script
+enable_passwd = 'cisco123'      ## define a variable in python script
+
+[Cisco_Router]
+enable          ...== "Password:"      ## enter 'enable' and waiting "Password:" shows up
+$enable_passwd  ...== $cisco_name      ## enter 'cisco123', waiting 'ciscoasa' shows up
