@@ -75,13 +75,13 @@ print('###   Example   ###')
 
 for idx in range(1,10):
 
-   ip='192.168.1.'+str(idx)
+....ip='192.168.1.'+str(idx)
 
-   [Linux_Host]
+....[Linux_Host]
 
-   ifconfig ens192 $ip
+....ifconfig ens192 $ip
 
-   ping 8.8.8.8  ...==  "64 bytes from 8.8.8.8"
+....ping 8.8.8.8  ...==  "64 bytes from 8.8.8.8"
 
 [Python]
 
