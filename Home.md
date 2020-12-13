@@ -40,9 +40,9 @@ print(ping_result)
 
 ### 2.3. "...==" means checking output is expectation or not:
 
-"ls -l         ...== 'test.txt'"                :  On linux host, check whether text.txt is in current folder.
+ls -l         ...== 'test.txt'                :  On linux host, check whether text.txt is in current folder.
 
-"ping 8.8.8.8  ...== '64 bytes from 8.8.8.8"    :  On linux host, check whether it is successful to ping 8.8.8.8
+ping 8.8.8.8  ...== '64 bytes from 8.8.8.8'    :  On linux host, check whether it is successful to ping 8.8.8.8
 
 A script example in my home WiFi Box:
 
@@ -67,3 +67,18 @@ enable_passwd = 'cisco123'      ## define a variable in python script
 enable          ...== "Password:"      ## enter 'enable' and waiting "Password:" shows up
 
 $enable_passwd  ...== $cisco_name      ## enter 'cisco123', waiting 'ciscoasa' shows up
+
+### 3.2  One section of new language as a line in Script. For example:
+[Python]
+print('###   Example   ###')
+for idx in range(1,10):
+   ip='192.168.1.'+str(idx)
+
+   [Linux_Host]
+   ifconfig ens192 $ip
+   ping 8.8.8.8  ...==  "64 bytes from 8.8.8.8"
+
+[Python]
+print('###   Example  Done  ###')
+
+   
