@@ -89,6 +89,6 @@ for idx in range(1,10):
 print('###   Example  Done  ###')
 
 ## 5. Attentions:
-* The examples in the folder, are only to show to how to develop your automation basing on the "New Language".
+* The examples in the folder, are only to show to how to develop your automation basing on the "Network Automation Language".
 * The source code of the "New Language" is not in the folder. 
 If you are interested with the source code of the "New Language", please contact with me by email: robertdiao@hotmail.com
