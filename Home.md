@@ -1,5 +1,5 @@
 # Network Automation Language
-## 1. What can you do on the new automation language platform?
+## 1. Why do you want to use the new automation language platform?
 * Automatically deploy and monitor all device in your network
 * Develop automation test
 * Change your device become programmable  to your customer.
