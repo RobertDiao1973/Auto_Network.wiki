@@ -1,8 +1,8 @@
 # Network Automation Language
-## 1. What can you do wit the new automation language platform?
-* Help you to automatically deploy and monitor all device in your network
-* Help you to develop automation test
-* Make your network device become programmable to your customers
+## 1. What can you do on the new automation language platform?
+* Automatically deploy and monitor all device in your network
+* Develop automation test
+* Change your device become programmable  to your customer.
 
 ## 2. Advantages of the new automation language platform: 
 * **Human Style Language:** Anyone without any coding program can start 'Network Automation' immediately. 
